@@ -40,6 +40,20 @@ Full guide: https://github.com/thecode/berthward/blob/main/docs/getting-started.
 
 Beta: tried on two Unraid 7.4 servers. It is an AI agent, so its rules shape what it does and do not guarantee it. Independent project based on claude-unraid-manager by mygrexit; not affiliated with or endorsed by Anthropic.</Overview>
   <Changes>
+### 0.2.0-beta.1
+- Home Assistant: example tasks and documentation
+- Let hactl edit the YAML files of the Home Assistant configuration
+- Let hactl build automations, scripts, scenes and helpers
+- Let hactl operate Home Assistant, asking before every change
+- Let the Home Assistant app look at Home Assistant with hactl
+- Let the Home Assistant panel ask for Discord approval
+- Add the skeleton of the Home Assistant app
+- Say what a reload cannot load, and two clearer messages in hactl
+- Show what a hactl set request changes, above the request
+- Show approval requests in their own language, and changes as diffs
+- Have hactl check restart tell Claude to say what is active first
+- Move what is Unraid-specific into a platform profile
+
 ### 0.1.0-beta.9
 - Let a script task colour its output on Discord
 
@@ -52,9 +66,6 @@ Beta: tried on two Unraid 7.4 servers. It is an AI agent, so its rules shape wha
 
 ### 0.1.0-beta.6
 - Start the host helper from Berthward's own image
-
-### 0.1.0-beta.5
-- Do not report a task's script as missing while the task is still being written
 </Changes>
   <Category>Tools:System</Category>
   <WebUI>http://[IP]:[PORT:7682]/</WebUI>
