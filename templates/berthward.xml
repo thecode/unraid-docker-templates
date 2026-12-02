@@ -40,6 +40,9 @@ Full guide: https://github.com/thecode/berthward/blob/main/docs/getting-started.
 
 Beta: tried on two Unraid 7.4 servers. It is an AI agent, so its rules shape what it does and do not guarantee it. Independent project based on claude-unraid-manager by mygrexit; not affiliated with or endorsed by Anthropic.</Overview>
   <Changes>
+### 0.2.0-beta.2
+- Maintenance only, nothing changes in use.
+
 ### 0.2.0-beta.1
 - Home Assistant: example tasks and documentation
 - Let hactl edit the YAML files of the Home Assistant configuration
@@ -63,9 +66,6 @@ Beta: tried on two Unraid 7.4 servers. It is an AI agent, so its rules shape wha
 
 ### 0.1.0-beta.7
 - Add Python 3 to the image for scripts and tasks
-
-### 0.1.0-beta.6
-- Start the host helper from Berthward's own image
 </Changes>
   <Category>Tools:System</Category>
   <WebUI>http://[IP]:[PORT:7682]/</WebUI>
